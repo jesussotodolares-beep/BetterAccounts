@@ -1,0 +1,317 @@
+/* Importar la fuente */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* --- ESTILOS GENERALES Y LAVA --- */
+body {
+    font-family: 'Roboto', sans-serif;
+    /* --- FONDO DE LAVA --- */
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Lava_flow_at_Krafla%2C_Iceland.jpg/1920px-Lava_flow_at_Krafla%2C_Iceland.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #383021; 
+    /* ---------------------- */
+    color: #FFC000;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- CABECERA Y NAVEGACIÓN --- */
+header {
+    background-color: #2F241C;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 4px solid #58442D;
+}
+header h1 { color: #F8F0A2; margin: 0 0 10px 0; }
+nav ul { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; }
+nav a { color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 8px 15px; border: 1px solid transparent; transition: background-color 0.3s; }
+nav a:hover { background-color: #58442D; border-color: #FFC000; }
+
+/* --- CONTENIDO PRINCIPAL --- */
+main {
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: rgba(74, 66, 50, 0.9);
+    border-left: 2px solid #58442D;
+    border-right: 2px solid #58442D;
+    min-height: 100vh;
+}
+
+h2 {
+    color: #F8F0A2;
+    border-bottom: 2px solid #FFC000;
+    padding-bottom: 5px;
+    margin-top: 0;
+}
+
+h3 {
+    color: #4CAF50;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    border-bottom: 1px dashed #58442D;
+    padding-bottom: 5px;
+}
+
+/* --- ESTILOS DE BOTONES Y CAJAS CTA --- */
+/* Aplicado a <a> y <button> */
+.btn-primary {
+    background-color: #E60000 !important;
+    color: white;
+    border: 2px solid #FFC000;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    text-decoration: none; /* Para el CTA principal que es un <a> */
+    display: inline-block; /* Para el CTA principal que es un <a> */
+}
+
+.btn-secondary {
+    background-color: #3b5998 !important;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1em;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* --- ESTILO DE LA CAJA CTA PRINCIPAL --- */
+#vender-cta {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border: 3px solid #E60000;
+    margin-bottom: 40px;
+}
+#vender-cta h2 {
+    color: #F8F0A2;
+    font-size: 2.5em;
+    border-bottom: none;
+}
+#vender-cta p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+/* --- ESTILO DE TESTIMONIOS --- */
+#testimonios {
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    background-color: rgba(56, 48, 33, 0.9);
+}
+#testimonios h2 {
+    color: #FFC000;
+    font-size: 2em;
+    border-bottom: 2px solid #58442D;
+    margin-bottom: 15px;
+}
+
+
+/* --- ESTILO DEL PROCESO DE SEGURIDAD (Guía) --- */
+#proceso-seguridad {
+    padding: 40px 20px;
+    margin-top: 40px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.7);
+    border: 3px solid #FFC000;
+}
+.pasos-venta {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 30px;
+}
+.paso-card {
+    flex-basis: 33%; /* Divide en 3 columnas iguales */
+    padding: 15px;
+    background-color: #383021;
+    border: 1px solid #58442D;
+    border-radius: 5px;
+}
+.paso-card h3 {
+    color: #4CAF50;
+    margin-top: 0;
+}
+
+/* --- ESTILO DEL FORMULARIO DE VENTA COMPLETO --- */
+#vender-formulario {
+    padding: 40px 20px;
+    margin-top: 40px;
+    background-color: rgba(47, 36, 28, 0.9);
+    border: 2px solid #FFC000;
+    border-radius: 8px;
+}
+
+#vender-formulario h2 {
+    color: #F8F0A2;
+    text-align: center;
+    border-bottom: 2px solid #58442D;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+#form-venta label {
+    display: block;
+    font-weight: 700;
+    color: #F8F0A2;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+#form-venta input:not([type="submit"]),
+#form-venta textarea,
+#form-venta select { /* Incluimos el estilo para los select (dropdowns) */
+    width: calc(100% - 22px); 
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #58442D;
+    background-color: #383021;
+    color: #FFFFFF;
+    border-radius: 3px;
+    box-sizing: border-box; 
+    display: block; 
+}
+
+#form-venta textarea {
+    resize: vertical;
+}
+
+#form-venta .btn-primary {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* --- ESTILOS ESPECÍFICOS DEL FORMULARIO DE HABILIDADES --- */
+
+/* Estilo para el contenedor de las habilidades: 2 columnas */
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Una columna para la etiqueta, una para el campo */
+    gap: 5px 15px; /* Espacio vertical y horizontal */
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.skills-grid label {
+    margin: 0; /* Anula el margin-top de la etiqueta general */
+    font-weight: 400; /* Letra más delgada para la lista */
+}
+/* Aseguramos que los inputs dentro de la grilla se muestren en la segunda columna */
+.skills-grid input[type="number"] {
+    width: 100%; /* El input ocupa su columna completamente */
+}
+
+/* Estilo para las líneas de separación (hr) */
+.separator {
+    border: none;
+    border-top: 1px solid #58442D; /* Línea separadora oscura OSRS */
+    margin: 30px 0;
+}
+
+/* Estilo para las notas pequeñas bajo los campos */
+.nota-formulario {
+    font-size: 0.8em;
+    color: #AAA;
+    margin-top: -10px;
+    margin-bottom: 15px;
+    padding-left: 5px;
+}
+
+/* Estilo para los grupos de radio buttons (Si/No) */
+.radio-group {
+    margin-bottom: 15px;
+}
+.radio-group input[type="radio"] {
+    display: inline-block;
+    width: auto;
+    margin-right: 5px;
+}
+.radio-group label {
+    display: inline-block;
+    font-weight: 400;
+    margin-right: 20px;
+    color: #FFC000;
+}
+
+/* --- ESTILO DETALLADO DEL FOOTER --- */
+footer {
+    background-color: #2F241C;
+    padding: 30px 20px 10px 20px;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    text-align: left;
+    max-width: 800px;
+    margin: 0 auto 15px auto;
+}
+.footer-content h4 {
+    color: #F8F0A2;
+    border-bottom: 1px solid #58442D;
+    padding-bottom: 5px;
+}
+.footer-content p {
+    color: #CCC;
+    font-size: 0.9em;
+}
+.copyright {
+    text-align: center;
+    color: #888;
+    border-top: 1px solid #58442D;
+    padding-top: 10px;
+    font-size: 0.8em;
+}
+
+
+/* --- ADAPTABILIDAD (RESPONSIVE DESIGN) --- */
+@media (max-width: 768px) {
+    
+    /* Apilar las tarjetas de pasos de venta */
+    .pasos-venta {
+        flex-direction: column; 
+    }
+    .paso-card {
+        flex-basis: 100%; /* Ocupa todo el ancho en móvil */
+    }
+    
+    /* Reducir la fuente y apilar el footer */
+    header h1 {
+        font-size: 1.5em;
+        padding: 0 10px;
+    }
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-content > div {
+        margin-bottom: 15px;
+    }
+    
+    /* Ajustar el CTA principal */
+    #vender-cta h2 {
+        font-size: 1.8em;
+    }
+    .btn-primary {
+        font-size: 1em;
+        padding: 10px 20px;
+    }
+}
+
+/* Media Query específica para la grilla de habilidades en móviles */
+@media (max-width: 550px) {
+    .skills-grid {
+        grid-template-columns: 1fr; /* Una sola columna en pantallas muy pequeñas */
+    }
+    .skills-grid label {
+        border-bottom: 1px dotted rgba(255, 255, 255, 0.1);
+        padding-bottom: 3px;
+    }
+}
